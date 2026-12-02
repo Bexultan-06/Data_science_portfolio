@@ -2,6 +2,10 @@
 
 Team project. Team members: Khamidulla Bexultan (author of this portfolio), Mustafin Rustem, Aizere Dauletbayeva, Temirulan Sabyraly, Tomiris Yerzatkhan, Akmeiir Amirseit.
 
+
+**My role:** Data Cleaning: Fixing DataTypes, Hangling Missing vallues, Make Useful new features.
+
+
 ## Question
 
 MyAnimeList is a website where fans rate anime and keep lists of what they watch. We wanted to know what the best-rated titles have in common. Do popular titles score higher? Does the format (TV series, movie, short web series) or the number of episodes make a difference?
