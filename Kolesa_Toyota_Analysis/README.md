@@ -2,6 +2,8 @@
 
 Team project. Team members: Khamidulla Bexultan (author of this portfolio), Serikov Nurbolat, Ayazhan Aitzhanova, Akslu Myrzagali.
 
+**My role:** Data Parsing
+
 ## Question
 
 Toyota is the most common car brand on the Kazakhstan used-car market. We wanted to know what sets the asking price of a Toyota: its age, mileage, body type, or whether it is new. We also tested whether a model can predict the price from the details in a listing.
