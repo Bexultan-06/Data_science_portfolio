@@ -1,5 +1,7 @@
 # Who will say yes to a bank's term deposit offer?
 
+Individual project.
+
 ## Question
 
 A Portuguese bank phoned its clients to sell a term deposit, a savings product where the money stays in the bank for a fixed period at a fixed interest rate. Phone calls cost time, and only 11% of clients said yes. Can the bank use information it has before the call to predict who is likely to say yes, and call those clients first?
@@ -38,6 +40,6 @@ Accuracy was misleading here: always answering "no" is right 89% of the time, an
 
 ## Files
 
-- `Portugal_banking_improved.ipynb`: the full analysis. Open it and run all cells from top to bottom.
+- `Portugal_banking_.ipynb`: the full analysis. Open it and run all cells from top to bottom.
 - `banking.csv`: the data.
 - Needs Python with `pandas`, `numpy`, `matplotlib`, `seaborn` and `scikit-learn`.
